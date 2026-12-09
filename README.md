@@ -69,3 +69,10 @@ Le même résultat est obtenu en Python, dans le notebook, en SQL et dans Power 
 ![Power BI](captures/08_powerbi.png)
 
 ## Ce que j'ai appris / mes difficultés
+### ce que j'ai appris
+J'ai utilisé pour la première fois des librairies python
+j'ai retrouvé cmd et git bash que je n'avais pas utilisé depuis un certain temps
+j'ai créé mes premiers graphiques sur Power BI
+
+### mes difficultés
+la syntaxe très rigoureuse du sql et des commande CLI
