@@ -10,7 +10,7 @@ Dépôt de validation de mon environnement de travail, réalisé par **Prénom N
 | VS Code | 1.149.1 | OK |
 | Python | 3.14.10 | OK |
 | pandas | 3.1.2 | OK |
-| Notebook (Jupyter VS Code ou Colab) | 5.9.1 | OK |
+| Notebook (Jupyter VS Code ou Colab) | 2025.9.1 | OK |
 | MySQL Server | 8.4 | OK |
 | MySQL Workbench | 26.10.0.1 | OK |
 | Power BI Desktop | 2.160.1233.0 | OK |
