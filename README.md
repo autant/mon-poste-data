@@ -6,14 +6,14 @@ Dépôt de validation de mon environnement de travail, réalisé par **Prénom N
 
 | Outil | Version | Statut |
 |---|---|---|
-| Git / Git Bash | ... | OK |
-| VS Code | ... | OK |
-| Python | ... | OK |
-| pandas | ... | OK |
-| Notebook (Jupyter VS Code ou Colab) | ... | OK |
-| MySQL Server | ... | OK |
-| MySQL Workbench | ... | OK |
-| Power BI Desktop | ... | OK |
+| Git / Git Bash | 2.56.1 | OK |
+| VS Code | 1.149.1 | OK |
+| Python | 3.14.10 | OK |
+| pandas | 3.1.2 | OK |
+| Notebook (Jupyter VS Code ou Colab) | 5.9.1 | OK |
+| MySQL Server | 8.4 | OK |
+| MySQL Workbench | 26.10.0.1 | OK |
+| Power BI Desktop | 2.160.1233.0 | OK |
 
 ## Structure du dépôt
 
